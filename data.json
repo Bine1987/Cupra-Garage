@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated": "2026-12-05T09:15:55.824Z",
+  "updated": "2026-12-05T18:11:45.962Z",
   "fuel": [
     {
       "Datum": "16. 10. 2026",
@@ -100,6 +100,17 @@
       "Opomba": "Tankano do vrha (potrjeno). Od 21. 11. (56.847 km) 530 km, dejanska poraba 45,530/530×100 = 8,59 l/100 km. BC od točenja: 529 km, 8,8 l/100 km. Gorivo 64,33 € pred popustom 0,46 €; 5,20 € za drug izdelek ni v strošku goriva (račun skupaj 69,07 €).",
       "Kilometri": "57377",
       "BC poraba (l/100 km)": "8,8"
+    },
+    {
+      "Datum": "5. 12. 2026",
+      "Črpalka": "MOL Letuš, Šmartno ob Paki",
+      "Gorivo": "EVO 95",
+      "Cena (€/l)": "1,40",
+      "Znesek (€)": "49,23",
+      "Litri (izračun)": "35,55",
+      "Opomba": "Tankano do vrha (potrjeno). Od 28. 11. (57.377 km) 388 km; dejanska poraba 35,550/388×100 = 9,16 l/100 km. BC od točenja: 388 km, 9,4 l/100 km, 8 h 34 min, 45 km/h. Doseg po tankanju 580 km. Račun 15:14:09: 49,59 € pred popustom, popust 0,36 €.",
+      "Kilometri": "57765",
+      "BC poraba (l/100 km)": "9,4"
     }
   ],
   "costs": [
