@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated": "2026-12-10T04:43:23.466Z",
+  "updated": "2026-12-10T11:27:34.307Z",
   "fuel": [
     {
       "Datum": "16. 10. 2026",
@@ -149,5 +149,72 @@
       "Naslednji servis": "",
       "Opomba": "Kilometrina ocenjena (~50.000 km), ni potrjena; ocena na podlagi stanja ob nakupu in 16. 10. 2026."
     }
-  ]
+  ],
+  "maintenance": [
+    {
+      "ID": "engine",
+      "Komponenta": "Motor EA888",
+      "Naslednji poseg (km)": "",
+      "Najpoznejši datum (YYYY-MM-DD)": "",
+      "Opomba": "",
+      "Posodobljeno": ""
+    },
+    {
+      "ID": "dsg",
+      "Komponenta": "Menjalnik DSG",
+      "Naslednji poseg (km)": "",
+      "Najpoznejši datum (YYYY-MM-DD)": "",
+      "Opomba": "",
+      "Posodobljeno": ""
+    },
+    {
+      "ID": "haldex",
+      "Komponenta": "Haldex / 4Drive",
+      "Naslednji poseg (km)": "",
+      "Najpoznejši datum (YYYY-MM-DD)": "",
+      "Opomba": "",
+      "Posodobljeno": ""
+    },
+    {
+      "ID": "diff",
+      "Komponenta": "Zadnji diferencial",
+      "Naslednji poseg (km)": "",
+      "Najpoznejši datum (YYYY-MM-DD)": "",
+      "Opomba": "",
+      "Posodobljeno": ""
+    },
+    {
+      "ID": "brakes",
+      "Komponenta": "Zavore",
+      "Naslednji poseg (km)": "",
+      "Najpoznejši datum (YYYY-MM-DD)": "",
+      "Opomba": "",
+      "Posodobljeno": ""
+    },
+    {
+      "ID": "tires",
+      "Komponenta": "Pnevmatike",
+      "Naslednji poseg (km)": "",
+      "Najpoznejši datum (YYYY-MM-DD)": "",
+      "Opomba": "",
+      "Posodobljeno": ""
+    },
+    {
+      "ID": "dcc",
+      "Komponenta": "DCC / podvozje",
+      "Naslednji poseg (km)": "",
+      "Najpoznejši datum (YYYY-MM-DD)": "",
+      "Opomba": "",
+      "Posodobljeno": ""
+    },
+    {
+      "ID": "general",
+      "Komponenta": "Splošni servis",
+      "Naslednji poseg (km)": "",
+      "Najpoznejši datum (YYYY-MM-DD)": "",
+      "Opomba": "",
+      "Posodobljeno": ""
+    }
+  ],
+  "repairs": []
 }
