@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated": "2026-12-10T11:29:46.856Z",
+  "updated": "2026-12-10T12:38:13.534Z",
   "fuel": [
     {
       "Datum": "16. 10. 2026",
@@ -154,33 +154,33 @@
     {
       "ID": "engine",
       "Komponenta": "Motor EA888",
-      "Naslednji poseg (km)": "",
+      "Naslednji poseg (km)": "60000",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Opomba": "",
+      "Opomba": "Motorno olje + filter: interval 15.000 km; naslednji načrtovani poseg pri 60.000 km (ni še opravljen).",
       "Posodobljeno": ""
     },
     {
       "ID": "dsg",
       "Komponenta": "Menjalnik DSG",
-      "Naslednji poseg (km)": "",
+      "Naslednji poseg (km)": "60000",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Opomba": "",
+      "Opomba": "DSG: naslednji načrtovani servis pri 60.000 km; izvedba še ni potrjena.",
       "Posodobljeno": ""
     },
     {
       "ID": "haldex",
       "Komponenta": "Haldex / 4Drive",
-      "Naslednji poseg (km)": "",
+      "Naslednji poseg (km)": "60000",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Opomba": "",
+      "Opomba": "Haldex / 4Drive: naslednji načrtovani servis pri 60.000 km; izvedba še ni potrjena.",
       "Posodobljeno": ""
     },
     {
       "ID": "diff",
       "Komponenta": "Zadnji diferencial",
-      "Naslednji poseg (km)": "",
+      "Naslednji poseg (km)": "60000",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Opomba": "",
+      "Opomba": "Zadnji diferencial: naslednja menjava olja pri 60.000 km; izvedba še ni potrjena.",
       "Posodobljeno": ""
     },
     {
@@ -214,6 +214,14 @@
       "Najpoznejši datum (YYYY-MM-DD)": "",
       "Opomba": "",
       "Posodobljeno": ""
+    },
+    {
+      "ID": "spark",
+      "Komponenta": "Vžigalne svečke",
+      "Naslednji poseg (km)": "60000",
+      "Najpoznejši datum (YYYY-MM-DD)": "",
+      "Opomba": "Menjava svečk načrtovana pri 60.000 km; izvedba še ni potrjena.",
+      "Posodobljeno": "2026-12-10"
     }
   ],
   "repairs": []
