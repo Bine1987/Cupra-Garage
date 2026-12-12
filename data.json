@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated": "2026-12-12T03:41:04.021Z",
+  "updated": "2026-12-12T18:59:29.018Z",
   "fuel": [
     {
       "Datum": "16. 10. 2026",
@@ -111,6 +111,17 @@
       "Opomba": "Tankano do vrha (potrjeno). Od 28. 11. (57.377 km) 388 km; dejanska poraba 35,550/388×100 = 9,16 l/100 km. BC od točenja: 388 km, 9,4 l/100 km, 8 h 34 min, 45 km/h. Doseg po tankanju 580 km. Račun 15:14:09: 49,59 € pred popustom, popust 0,36 €.",
       "Kilometri": "57765",
       "BC poraba (l/100 km)": "9,4"
+    },
+    {
+      "Datum": "12. 12. 2026",
+      "Črpalka": "MOL Celje Mariborska jug",
+      "Gorivo": "EVO 95",
+      "Cena (€/l)": "1,43",
+      "Znesek (€)": "60,02",
+      "Litri (izračun)": "42,33",
+      "Opomba": "Tankano do vrha (potrjeno). Od 5. 12. (57.765 km) 477 km; dejanska poraba 42,330/477×100 = 8,87 l/100 km. BC od točenja: 476 km, 9,1 l/100 km, 10 h 14 min, 47 km/h. Doseg pred tankanjem 150 km, zunanja temperatura 0,5 °C. Račun 18:43:26: 60,45 € pred popustom, popust 0,43 €; dodaten nakup 5,20 € izključen (račun skupaj 65,22 €).",
+      "Kilometri": "58242",
+      "BC poraba (l/100 km)": "9,1"
     }
   ],
   "costs": [
