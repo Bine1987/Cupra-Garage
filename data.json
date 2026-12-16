@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated": "2026-12-16T15:17:56.498Z",
+  "updated": "2026-12-16T22:41:09.473Z",
   "fuel": [
     {
       "Datum": "16. 10. 2026",
@@ -122,6 +122,17 @@
       "Opomba": "Tankano do vrha (potrjeno). Od 5. 12. (57.765 km) 477 km; dejanska poraba 42,330/477×100 = 8,87 l/100 km. BC od točenja: 476 km, 9,1 l/100 km, 10 h 14 min, 47 km/h. Doseg pred tankanjem 150 km, zunanja temperatura 0,5 °C. Račun 18:43:26: 60,45 € pred popustom, popust 0,43 €; dodaten nakup 5,20 € izključen (račun skupaj 65,22 €).",
       "Kilometri": "58242",
       "BC poraba (l/100 km)": "9,1"
+    },
+    {
+      "Datum": "16. 12. 2026",
+      "Črpalka": "Shell Trbovlje, Vodenska cesta 28 A",
+      "Gorivo": "FS Euro95",
+      "Cena (€/l)": "1,54",
+      "Znesek (€)": "35,36",
+      "Litri (izračun)": "22,90",
+      "Opomba": "Dopolnjeno do vrha (potrjeno). Od 12. 12. (58.242 km) 254 km; dejanska poraba 22,90/254×100 = 9,02 l/100 km. BC od točenja: 254 km, 9,0 l/100 km, doseg pred tankanjem 400 km, zunanja temperatura 8 °C. Račun SI6120-11-165944; dodaten nakup 4,90 € izključen (račun skupaj 40,26 €).",
+      "Kilometri": "58496",
+      "BC poraba (l/100 km)": "9"
     }
   ],
   "costs": [
