@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated": "2026-12-19T15:37:29.817Z",
+  "updated": "2026-12-19T19:21:47.556Z",
   "fuel": [
     {
       "Datum": "16. 10. 2026",
@@ -133,6 +133,17 @@
       "Opomba": "Dopolnjeno do vrha (potrjeno). Od 12. 12. (58.242 km) 254 km; dejanska poraba 22,90/254×100 = 9,02 l/100 km. BC od točenja: 254 km, 9,0 l/100 km, doseg pred tankanjem 400 km, zunanja temperatura 8 °C. Račun SI6120-11-165944; dodaten nakup 4,90 € izključen (račun skupaj 40,26 €).",
       "Kilometri": "58496",
       "BC poraba (l/100 km)": "9"
+    },
+    {
+      "Datum": "19. 12. 2026",
+      "Črpalka": "Shell Celje Aero, Dečkova cesta 39",
+      "Gorivo": "FS Euro95",
+      "Cena (€/l)": "1,54",
+      "Znesek (€)": "64,08",
+      "Litri (izračun)": "41,50",
+      "Opomba": "Tankano do vrha (potrjeno). Od 16. 12. (58.496 km) 482 km; dejanska poraba 41,50/482×100 = 8,61 l/100 km. BC poraba 8,8 l/100 km (podatek uporabnika). Doseg po tankanju 630 km, zunanja temperatura 12,5 °C. Račun SI6123C-11-16425.",
+      "Kilometri": "58978",
+      "BC poraba (l/100 km)": "8,8"
     }
   ],
   "costs": [
