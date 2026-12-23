@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated": "2026-12-23T09:22:22.801Z",
+  "updated": "2026-12-23T16:50:20.830Z",
   "fuel": [
     {
       "Datum": "16. 10. 2026",
@@ -175,12 +175,11 @@
   "services": [
     {
       "Datum": "9. 9. 2026",
-      "Kilometri": "50000",
-      "Vrsta servisa": "Zavorni sistem",
-      "Opravljeno delo": "Menjava sprednjih zavornih ploščic TRW",
-      "Strošek (€)": "85",
-      "Naslednji servis": "",
-      "Opomba": "Kilometrina ocenjena (~50.000 km), ni potrjena; ocena na podlagi stanja ob nakupu in 16. 10. 2026."
+      "Strošek (€)": "85"
+    },
+    {
+      "Datum": "23. 12. 2026",
+      "Strošek (€)": "917,49"
     }
   ],
   "maintenance": [
@@ -189,7 +188,6 @@
       "Komponenta": "Motor EA888",
       "Naslednji poseg (km)": "60000",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Opomba": "Motorno olje + filter: interval 15.000 km; naslednji načrtovani poseg pri 60.000 km (ni še opravljen).",
       "Posodobljeno": ""
     },
     {
@@ -197,7 +195,6 @@
       "Komponenta": "Menjalnik DSG",
       "Naslednji poseg (km)": "60000",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Opomba": "DSG: naslednji načrtovani servis pri 60.000 km; izvedba še ni potrjena.",
       "Posodobljeno": ""
     },
     {
@@ -205,7 +202,6 @@
       "Komponenta": "Haldex / 4Drive",
       "Naslednji poseg (km)": "60000",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Opomba": "Haldex / 4Drive: naslednji načrtovani servis pri 60.000 km; izvedba še ni potrjena.",
       "Posodobljeno": ""
     },
     {
@@ -213,7 +209,6 @@
       "Komponenta": "Zadnji diferencial",
       "Naslednji poseg (km)": "60000",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Opomba": "Zadnji diferencial: naslednja menjava olja pri 60.000 km; izvedba še ni potrjena.",
       "Posodobljeno": ""
     },
     {
@@ -221,7 +216,6 @@
       "Komponenta": "Zavore",
       "Naslednji poseg (km)": "",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Opomba": "",
       "Posodobljeno": ""
     },
     {
@@ -229,7 +223,6 @@
       "Komponenta": "Pnevmatike",
       "Naslednji poseg (km)": "",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Opomba": "",
       "Posodobljeno": ""
     },
     {
@@ -237,7 +230,6 @@
       "Komponenta": "DCC / podvozje",
       "Naslednji poseg (km)": "",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Opomba": "",
       "Posodobljeno": ""
     },
     {
@@ -245,7 +237,6 @@
       "Komponenta": "Splošni servis",
       "Naslednji poseg (km)": "",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Opomba": "",
       "Posodobljeno": ""
     },
     {
@@ -253,7 +244,6 @@
       "Komponenta": "Vžigalne svečke",
       "Naslednji poseg (km)": "60000",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Opomba": "Menjava svečk načrtovana pri 60.000 km; izvedba še ni potrjena.",
       "Posodobljeno": "2026-12-10"
     }
   ],
