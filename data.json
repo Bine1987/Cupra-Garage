@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated": "2026-12-24T01:59:12.624Z",
+  "updated": "2026-12-24T08:42:45.904Z",
   "fuel": [
     {
       "Datum": "16. 10. 2026",
@@ -186,36 +186,41 @@
     {
       "ID": "engine",
       "Komponenta": "Motor EA888",
-      "Naslednji poseg (km)": "60000",
+      "Naslednji poseg (km)": "74105",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Posodobljeno": ""
+      "Servisni interval (km)": "15000",
+      "Posodobljeno": "2026-12-24"
     },
     {
       "ID": "dsg",
       "Komponenta": "Menjalnik DSG",
-      "Naslednji poseg (km)": "60000",
+      "Naslednji poseg (km)": "119105",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Posodobljeno": ""
+      "Servisni interval (km)": "60000",
+      "Posodobljeno": "2026-12-24"
     },
     {
       "ID": "haldex",
       "Komponenta": "Haldex / 4Drive",
-      "Naslednji poseg (km)": "60000",
+      "Naslednji poseg (km)": "89105",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Posodobljeno": ""
+      "Servisni interval (km)": "30000",
+      "Posodobljeno": "2026-12-24"
     },
     {
       "ID": "diff",
       "Komponenta": "Zadnji diferencial",
-      "Naslednji poseg (km)": "60000",
+      "Naslednji poseg (km)": "119105",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Posodobljeno": ""
+      "Servisni interval (km)": "60000",
+      "Posodobljeno": "2026-12-24"
     },
     {
       "ID": "brakes",
       "Komponenta": "Zavore",
       "Naslednji poseg (km)": "",
       "Najpoznejši datum (YYYY-MM-DD)": "",
+      "Servisni interval (km)": "",
       "Posodobljeno": ""
     },
     {
@@ -223,6 +228,7 @@
       "Komponenta": "Pnevmatike",
       "Naslednji poseg (km)": "",
       "Najpoznejši datum (YYYY-MM-DD)": "",
+      "Servisni interval (km)": "",
       "Posodobljeno": ""
     },
     {
@@ -230,6 +236,7 @@
       "Komponenta": "DCC / podvozje",
       "Naslednji poseg (km)": "",
       "Najpoznejši datum (YYYY-MM-DD)": "",
+      "Servisni interval (km)": "",
       "Posodobljeno": ""
     },
     {
@@ -237,14 +244,24 @@
       "Komponenta": "Splošni servis",
       "Naslednji poseg (km)": "",
       "Najpoznejši datum (YYYY-MM-DD)": "",
+      "Servisni interval (km)": "",
       "Posodobljeno": ""
     },
     {
       "ID": "spark",
       "Komponenta": "Vžigalne svečke",
-      "Naslednji poseg (km)": "60000",
+      "Naslednji poseg (km)": "119105",
       "Najpoznejši datum (YYYY-MM-DD)": "",
-      "Posodobljeno": "2026-12-10"
+      "Servisni interval (km)": "60000",
+      "Posodobljeno": "2026-12-24"
+    },
+    {
+      "ID": "angle",
+      "Komponenta": "Odgon / kotni prenos",
+      "Naslednji poseg (km)": "119105",
+      "Najpoznejši datum (YYYY-MM-DD)": "",
+      "Servisni interval (km)": "60000",
+      "Posodobljeno": "2026-12-24"
     }
   ],
   "repairs": []
