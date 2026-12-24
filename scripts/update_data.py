@@ -33,6 +33,21 @@ for attempt in range(3):
         ):
             raise ValueError('API ni vrnil veljavnih podatkov')
 
+        # Public service history: dates and totals only; keep full source records private.
+        def public_rows(rows, fields):
+            if not isinstance(rows, list) or not all(isinstance(row, dict) for row in rows):
+                raise ValueError('Neveljavne vrstice za javni izvoz')
+            return [{key: row[key] for key in fields if key in row and isinstance(row[key], (str, int, float, type(None)))} for row in rows]
+
+        data['services'] = public_rows(data['services'], ('Datum', 'Strošek (€)'))
+        if 'maintenance' in data:
+            data['maintenance'] = public_rows(data['maintenance'], (
+                'ID', 'Komponenta', 'Naslednji poseg (km)',
+                'Najpoznejši datum (YYYY-MM-DD)', 'Servisni interval (km)', 'Posodobljeno'
+            ))
+        if 'repairs' in data:
+            data['repairs'] = public_rows(data['repairs'], ('Datum', 'Strošek (€)'))
+
         output = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
         if len(output.encode('utf-8')) > 2_000_000:
             raise ValueError('Prevelik odgovor API-ja')
