@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated": "2026-12-26T14:17:55.127Z",
+  "updated": "2026-12-26T18:57:16.830Z",
   "fuel": [
     {
       "Datum": "16. 10. 2026",
@@ -144,6 +144,17 @@
       "Opomba": "Tankano do vrha (potrjeno). Od 16. 12. (58.496 km) 482 km; dejanska poraba 41,50/482×100 = 8,61 l/100 km. BC poraba 8,8 l/100 km (podatek uporabnika). Doseg po tankanju 630 km, zunanja temperatura 12,5 °C. Račun SI6123C-11-16425.",
       "Kilometri": "58978",
       "BC poraba (l/100 km)": "8,8"
+    },
+    {
+      "Datum": "26. 12. 2026",
+      "Črpalka": "MOL Lenart, Kraigherjeva ulica 19",
+      "Gorivo": "EVO 95",
+      "Cena (€/l)": "1,53",
+      "Znesek (€)": "58,52",
+      "Litri (izračun)": "38,45",
+      "Opomba": "Tankano do vrha (potrjeno). Od 19. 12. (58.978 km) 414 km; dejanska poraba 38,450/414×100 = 9,29 l/100 km. BC poraba 9,2 l/100 km (podatek uporabnika). Doseg po tankanju 600 km, zunanja temperatura 7 °C. Račun 16:03:18, interna št. 186632: 58,91 € pred popustom, popust 0,39 €; pijača 2,29 € izključena (skupaj 60,81 €).",
+      "Kilometri": "59392",
+      "BC poraba (l/100 km)": "9,2"
     }
   ],
   "costs": [
