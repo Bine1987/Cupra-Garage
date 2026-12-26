@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "unavailable",
   "region": "SLOVENIA_MIDDLE",
-  "source": "https://meteo.arso.gov.si/uploads/probase/www/warning/text/sl/warning_SLOVENIA_MIDDLE_latest_CAP.xml",
-  "fetched_at": "2026-12-26T19:40:18.573141+00:00",
+  "fetched_at": "2026-12-26T22:59:47.778504+00:00",
+  "error": "The read operation timed out",
   "warnings": []
 }
