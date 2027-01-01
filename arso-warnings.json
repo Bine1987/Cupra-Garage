@@ -2,7 +2,7 @@
   "status": "ok",
   "region": "SLOVENIA_MIDDLE",
   "source": "https://meteo.arso.gov.si/uploads/probase/www/warning/text/sl/warning_SLOVENIA_MIDDLE_latest_CAP.xml",
-  "fetched_at": "2026-12-31T21:30:52.773858+00:00",
+  "fetched_at": "2027-01-01T02:04:36.148229+00:00",
   "warnings": [
     {
       "level": "yellow",
